@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is a **stud**. Please help the wiki expand it.
+
 **Commands** are a crucial part of [PengLang](PengLang).  
 There are a variety of **commands** in PengLang.  
 A command in PengLang is also known as a function.  
