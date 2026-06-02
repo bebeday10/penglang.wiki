@@ -14,7 +14,7 @@
 
 [bebeday10](https://github.com/bebeday10) began working on PengLang on May 31st 2026. 
 
-PengLang has gained extensive use in the **fish** community. It is widely taught to penguins<sup>[1](#fn1)</sup>. PengLang has consistently ranked top penguin on the [Penguin Community Index](Penguin Community Index).
+PengLang has gained extensive use in the **fish** community. It is widely taught to penguins<sup>[1](#fn1)</sup>. PengLang has consistently ranked top penguin on the [Penguin Community Index](<Penguin Community Index>).
 
 # History
 
