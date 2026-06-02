@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is a **stud**. Please help the wiki expand it.
+> This page is a **stub**. Please help the wiki expand it.
 
 |FishLang| |
 |:---|:---|
