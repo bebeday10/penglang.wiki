@@ -2,6 +2,7 @@
 |:---|:---|
 | Lives | Icy regions |
 | Occupation | Doing commands |
+| Food | Fish |
 
 **Penguins** are animals that live on icy regions. In [PengLang](PengLang), penguins can do a variety of things, known as [commands](Command).
 
@@ -10,3 +11,6 @@ Penguins first came about when PengLang was conceived. Penguins could talk, shou
 
 # Civilization 
 Many penguins live at the [city](<Penguin City>). Some parts of the city has [factories](<Function Factory>).
+
+# Everyday life
+Penguins eat [fish](Fish) and waddle around. Some penguins work at factories, but most just waddle on ice.
