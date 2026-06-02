@@ -1,7 +1,7 @@
 **Commands** are a crucial part of [PengLang](PengLang).  
 There are a variety of **commands** in PengLang.  
 A command in PengLang is also known as a function.  
-This is because penguins need to have fish.  
+This is because [penguins](Penguin) need to have [fish](Fish).  
 They use `fish("gold")` to fish them.  
 
 # Examples
