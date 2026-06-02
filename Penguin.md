@@ -1,3 +1,8 @@
+| Penguins | |
+|:---|:---|
+| Lives | Icy regions |
+| Occupation | Doing commands |
+
 **Penguins** are animals that live on icy regions. In [PengLang](PengLang), penguins can do a variety of things, known as [commands](Command).
 
 # History
