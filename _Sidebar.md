@@ -2,4 +2,5 @@
 
 🏠 [penguin housing](Home)  
 🐧🧑‍💻 [the main one](PengLang)  
+🐧 [penguins](Penguin)
 📃 [command (meaning)](Command)
