@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is a **stud**. Please help the wiki expand it.
+> This page is a **stub**. Please help the wiki expand it.
 
 **Commands** are a crucial part of [PengLang](PengLang).  
 There are a variety of **commands** in PengLang.  
