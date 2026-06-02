@@ -1,3 +1,15 @@
+| **PengLang** | |
+|:---|:---|
+| Type | DSL |
+| Designed by | bebeday10 |
+| Developer | bebeday10| 
+| First appeared | May 31 2026 |
+| Stable release | 0.0.1 |
+| OS | Cross-platform |
+| License | MIT License |
+| Influenced by | Python |
+| Influenced | FishLang |
+
 **PengLang** is a [domain-specific language](https://en.wikipedia.org/wiki/Domain-specific_language) that let's penguins code in ***Style***™.
 
 [bebeday10](https://github.com/bebeday10) began working on PengLang on May 31st 2026. 
