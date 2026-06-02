@@ -1,0 +1,7 @@
+**Penguins** are animals that live on icy regions. In [PengLang](PengLang), penguins can do a variety of things, known as [commands](Command).
+
+# History
+Penguins first came about when PengLang was conceived. Penguins could talk, shout, dance, do tasks, and many other things.
+
+# Civilization 
+Many penguins live at the [city](<Penguin City>). Some parts of the city has [factories](<Function Factory>).
