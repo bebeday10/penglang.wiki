@@ -1,1 +1,1 @@
-If you are reading this, you aren't a fish. 🐟
+If you are reading this, you aren't a [fish](Fish). 🐟
