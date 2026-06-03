@@ -14,3 +14,6 @@ Many penguins live at the [city](<Penguin City>). Some parts of the city has [fa
 
 # Everyday life
 Penguins eat [fish](Fish) and waddle around. Some penguins work at factories, but most just waddle on ice.
+
+# PengLang
+In PengLang, penguins have to follow steps and rules, but they do remember what they do.
