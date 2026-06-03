@@ -5,7 +5,7 @@
 |:---|:---|
 | Influenced by | [PengLang](PengLang) |
 
-**FishLang** is a language inspired by [PengLang](PengLang). It is widely taught to fish as the "superior" language to PengLang. 
+**FishLang** is a language inspired by [PengLang](PengLang). It is widely taught to fish as the "superior" language to PengLang, although there is no proof.
 
 # History
 FishLang was conceived on June 2nd, 2026 by fishday10. It was thought as a language where fish can communicate to each other with coding. It inherited a few design philosophies from _PengLang_.
