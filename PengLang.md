@@ -24,7 +24,9 @@ PengLang was conceived on May 31st 2026 with the idea of "What if Python was pen
 ```PengLang
 say("hello world")
 ```
-
+# Modules
+[Modules](Module) are additions to PengLang that add extra [commands](Command) to PengLang.  
+[Fish](Fish) have praised this for "innovation without wasting space for the original".
 # Languages influenced by PengLang
 
 - [FishLang](FishLang) (unknown fish language)
