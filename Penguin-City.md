@@ -15,4 +15,4 @@ The economy is increasing by the minute due to [factories](<Function Factory>).
 
 # Culture
 
-Every year on May 31st, the penguins celebrate the # ## [Penguin Food Festival](<Penguin Food Festival>).
+Every year on May 31st, the penguins celebrate the [Penguin Food Festival](<Penguin Food Festival>).
