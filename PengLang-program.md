@@ -1,0 +1,1 @@
+**A PengLang program** is a program that mainly uses [PengLang](PengLang). Otherwise, it is not considered a PengLang program according to the [penguin community](<Penguin Community>).
