@@ -7,7 +7,8 @@
 
 # Etymology 
 Penguins are the main living things that live in this area, therefore being called Penguin City.
-
+# History
+The Penguin City was made from a community effort by the [penguin community](<Penguin community>) as an effort to grow and evolve.
 # Economy 
 
 The economy is increasing by the minute due to [factories](<Function Factory>).
