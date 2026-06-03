@@ -28,7 +28,7 @@ say_hello()
 hello
 ```
 # Running Functions
-A factory-made function is ran by going to the factory and asking: "May I be ran?", and then the factory runs the function.
+A factory-made function is ran by going to the factory and asking: "May I be ran?", and then the factory runs the function. The factory remembers functions once they are made.
 
 # The current state of the factory
 Currently, the factory can't work by itself. It has to ask penguins to do the job for them. Please don't pressure the factory.
