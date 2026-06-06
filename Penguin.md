@@ -4,7 +4,7 @@
 | Occupation | Doing commands |
 | Food | Fish |
 
-**Penguins** are animals that live on icy regions. In [PengLang](PengLang), penguins can do a variety of things, known as [commands](Command).
+**Penguins** are animals that live on [icy regions](Ice). In [PengLang](PengLang), penguins can do a variety of things, known as [commands](Command).
 
 # History
 Penguins first came about when PengLang was conceived. Penguins could talk, shout, dance, do tasks, and many other things.
