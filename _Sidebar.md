@@ -22,3 +22,5 @@
 🧊 [ice](Ice)  
 📖 [this thing](<PengLang wiki>)  
 📖↔️ [this thing's side](<Sidebar>)  
+📃👇 [the page called this page](<This page>)
+📃👉 [the page called that page](<That page>)
