@@ -21,4 +21,5 @@
 💭🐧🧑‍💻 [the penguin language is imaginary apparently](<"PengLang is imaginary!">)  
 🧊 [ice](Ice)  
 📖 [this thing](<PengLang wiki>)  
-📖↔️ [this thing's side](<Sidebar>)
+📖↔️ [this thing's side](<Sidebar>)  
+📖↔️✅ [here](<_Sidebar>)
