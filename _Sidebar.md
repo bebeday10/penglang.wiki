@@ -20,3 +20,4 @@
 🪙🪙 [when you nick your nicks](<Nickel life>)  
 💭🐧🧑‍💻 [the penguin language is imaginary apparently](<"PengLang is imaginary!">)  
 🧊 [ice](Ice)
+📖 [this thing](<PengLang wiki>)
