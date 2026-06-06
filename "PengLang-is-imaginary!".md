@@ -1,0 +1,1 @@
+No it isn't. You're on it's [wiki page](Home)! [Thanks for earning me another nickel.](<Nickel life>)
