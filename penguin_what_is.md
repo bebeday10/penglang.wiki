@@ -1,1 +1,1 @@
-`penguin_what_is` is a [command](Command) for penguin to understand what the object is.
+`penguin_what_is` is a [command](Command) for penguin to understand what the object is[.](_hidden-banana)
