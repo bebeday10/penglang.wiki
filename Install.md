@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > This is a serious page.
 
-This is a step by step guide on how to code [PengLang](PengLang).
+This is a step by step guide on how to install [PengLang](PengLang).
 
 # Getting started
 
