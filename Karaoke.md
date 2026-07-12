@@ -1,0 +1,1 @@
+Karaoke is a fun thing for [penguins](Penguin)
