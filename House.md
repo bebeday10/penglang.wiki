@@ -1,0 +1,1 @@
+A house is the main place to live. Inside it there are many [windows](Window).
