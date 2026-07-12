@@ -1,0 +1,1 @@
+Vending machines make food come out of them. They are really useful for [penguins](Penguin) that want a quick snack.
