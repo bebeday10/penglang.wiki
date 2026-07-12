@@ -1,0 +1,1 @@
+PengString is specifically for strings. It can change the string.
