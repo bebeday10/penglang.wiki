@@ -1,1 +1,1 @@
-PengPrint let's you print nicely, and includes unique ways to print.
+PengPrint lets you print nicely, and includes unique ways to print.
