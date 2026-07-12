@@ -1,0 +1,1 @@
+The penguin island is a island on [Penguin Globe](<Penguin Globe>). It is the place where penguins live and has a city called [Penguin City](<Penguin City>)
