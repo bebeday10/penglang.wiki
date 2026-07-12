@@ -1,4 +1,4 @@
-One may wonder, "Why does <PengLang>'s lists start at 0?" Please read this story.
+One may wonder, "Why does [PengLang](PengLang)'s lists start at 0?" Please read this story.
 
 Imagine 1 penguin.
 
