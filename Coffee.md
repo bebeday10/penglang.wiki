@@ -1,0 +1,1 @@
+Coffee is essential for [penguins](Penguin)
