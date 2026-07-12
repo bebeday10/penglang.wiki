@@ -1,0 +1,1 @@
+A window in [PengLang] is inside a home to show off sunlight, [fish](Fish) say that this is "propaganda".
