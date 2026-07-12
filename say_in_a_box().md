@@ -1,4 +1,4 @@
-`say_in_a_box()` let's the program say stuff in a box.
+`say_in_a_box()` lets the program say stuff in a box.
 
 # Parameters
 - message (Any): the message to say
