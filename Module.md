@@ -5,27 +5,27 @@ A **module** is an addition to [PengLang](PengLang), providing [penguins](Pengui
 [Fish](Fish) have praised this for "innovation without wasting space for the original".
 
 # Modules
-- <PengLink>
-    - <Hubs>
-        - <Coffee>
-        - <Karaoke>
-        - <Song>
-        - <Vending>
-    - <Central>
-- <PengSong>
-    - <PengSong>
-    - <PengSongDesign>
-- <PengCoffee>
-- <PengImage>
-- <PengIterable>
-- <PengKaraoke>
-- <PengMath>
-- <PengPath>
-- <PengPrint>
-- <PengRandom>
-- <PengString>
-- <PengThing>
-- <PengThis>
-- <PengVending>
-- <PengWindow>
-- <PengYesNo>
+- [PengLink](PengLink)
+    - [Hubs](Hubs)
+        - [Coffee](Coffee)
+        - [Karaoke](Karaoke)
+        - [Song](Song)
+        - [Vending](Vending)
+    - [Central](Central)
+- [PengSong](PengSong)
+    - [PengSong](PengSong)
+    - [PengSongDesign](PengSongDesign)
+- [PengCoffee](PengCoffee)
+- [PengImage](PengImage)
+- [PengIterable](PengIterable)
+- [PengKaraoke](PengKaraoke)
+- [PengMath](PengMath)
+- [PengPath](PengPath)
+- [PengPrint](PengPrint)
+- [PengRandom](PengRandom)
+- [PengString](PengString)
+- [PengThing](PengThing)
+- [PengThis](PengThis)
+- [PengVending](PengVending)
+- [PengWindow](PengWindow)
+- [PengYesNo](PengYesNo)
