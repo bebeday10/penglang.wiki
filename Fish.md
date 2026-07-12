@@ -21,4 +21,5 @@ Fish culture is extremely diverse. From [Vine Eating Day](<Vine Eating Day>) to 
 Fish is the #1 *Best-Eated Food* in the [Penguin Community Index](<Penguin Community Index>).
 
 # Misunderstandings
-Fish don't understand the human language *English*. Therefore, they don't understand how **PengLang** works no matter how much documentation.
+Fish don't understand the human language *English*. Therefore, they don't understand how **PengLang** works no matter how much documentation.  
+They also think [windows](Window) are propaganda because it is bad for their [mental health](<Mental Health>).
