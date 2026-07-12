@@ -1,0 +1,1 @@
+The Penguin Universe is a universe in [Penguin Multiverse](<Penguin Multiverse>). Inside is home to many [penguins](Penguin), such as the [Penguin City](Penguin City).
