@@ -1,0 +1,1 @@
+The Penguin Globe is a globe in [Penguin System](<Penguin System (in geography)>).
