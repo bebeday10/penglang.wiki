@@ -1,1 +1,1 @@
-A window in [PengLang] is inside a home to show off sunlight, [fish](Fish) say that this is "propaganda".
+A window in [PengLang](PengLang) is inside a home to show off sunlight, [fish](Fish) say that this is "propaganda" because showing off sunlight to them is bad for their [mental health](<Mental Health>).
