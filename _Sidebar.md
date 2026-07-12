@@ -29,4 +29,5 @@
 🐟👮 [the police of fish](<Fish Police>)  
 🐧❓ [what is that?](penguin_what_is)  
 🐧🧂 [what changed?](<Changelog>)  
-🐧⬇️ [get penglang](Install)
+🐧⬇️ [get penglang](Install)  
+🐧👥 [penguin's friends](<Penguin's Friends>)
