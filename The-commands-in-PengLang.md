@@ -1,0 +1,25 @@
+PengLang includes many commands.
+- `say(message)`
+  - Say something.
+- `say_in_a_box(message, title, box_color)`
+  - Says something in a box.
+- `fish(thing)`
+- `task(function)`
+- `do(function)`
+- `penguin_do_over(iterable)`
+- `shout(message)`
+- `penguin_list(*items)`
+- `penguin_dict(**kwargs)`
+- `penguin_variable(name, value)`
+- `penguin_yesno_question(thing, condition = True, log: bool = False)`
+- `penguin_error(type, message)`
+- `dance(dance_style = "penguin", shouting: bool = False)`
+- `penguin_noise(noise = "penguin", shouting: bool = False, times: int = 1)`
+- `penguin_help(function)`
+- `penguin_function_maker(typeofthing, log_: bool = False, **funcargs)`
+- `penguin_multi_command(*commands)`
+- `penguin_execute(thing_to_execute: str)`
+- `horse(func)`
+- `multitask(func)`
+- `penguin_what_is(object: object)`
+- `penguin_ask(question)`
